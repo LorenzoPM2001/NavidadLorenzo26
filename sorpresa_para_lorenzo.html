@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#172b25">
+<title>Para Lorenzo ❤️</title>
+<style>
+:root{--green:#17372e;--red:#a52e3b;--gold:#e8c879;--cream:#fff8ed;--ink:#46352f}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px 16px;
+ background:radial-gradient(ellipse at 50% 20%,#315548 0,#172b25 55%,#101d19 100%);
+ color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;
+ background-image:radial-gradient(#fff 1px,transparent 1px);background-size:35px 35px}
+.scene{width:min(100%,560px);text-align:center;position:relative}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;font:11px Arial,sans-serif;color:#e6d3a2;margin-bottom:20px}
+h1{font-size:clamp(28px,7vw,43px);font-weight:normal;margin:0 0 10px;text-shadow:0 2px 20px #0005}
+.subtitle{font:13px Arial,sans-serif;color:#d9d4c6;margin:0 0 34px}
+.envelope-wrap{height:320px;display:grid;place-items:center;perspective:1000px;position:relative}
+.envelope{width:min(84vw,390px);height:245px;position:relative;cursor:pointer;filter:drop-shadow(0 22px 24px #0006);transform:translateY(12px);transition:transform .35s}
+.envelope:hover{transform:translateY(5px) scale(1.015)}
+.back{position:absolute;inset:0;background:#f8eedc;border-radius:8px}
+.letter{position:absolute;left:7%;width:86%;height:90%;bottom:4%;padding:24px 18px;background:#fffaf0;color:var(--ink);
+ border:1px solid #e8d8bd;box-shadow:0 2px 12px #0002;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;
+ transition:transform 1s cubic-bezier(.2,.8,.2,1),bottom 1s;overflow:hidden}
+.letter:before{content:"";position:absolute;inset:8px;border:1px solid #d9c49b;pointer-events:none}
+.letter .mini{font:10px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:#9b7840;margin-bottom:10px}
+.letter h2{font-size:clamp(22px,5vw,29px);font-weight:normal;margin:0 0 10px;color:#8e2938}
+.letter p{font-size:clamp(12px,2.7vw,15px);line-height:1.55;margin:0;max-width:290px}
+.letter .date{margin-top:13px;font-size:13px;color:#987341;letter-spacing:.12em}
+.front{position:absolute;inset:0;z-index:3;border-radius:8px;overflow:hidden;
+ background:repeating-linear-gradient(135deg,#a52e3b 0 18px,#f8eedc 18px 36px,#1e493b 36px 54px,#f8eedc 54px 72px)}
+.front:after{content:"";position:absolute;inset:9px;border:1px solid #e8c879;border-radius:4px;opacity:.85}
+.flap{position:absolute;inset:0 0 auto;height:62%;z-index:5;transform-origin:top;transition:transform .85s cubic-bezier(.2,.7,.2,1);clip-path:polygon(0 0,100% 0,50% 100%);
+ background:linear-gradient(145deg,#f9eedb,#d9c6a5);filter:drop-shadow(0 3px 3px #0002)}
+.seal{position:absolute;z-index:6;left:50%;top:52%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;
+ display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#f8e6ae,#bd8d3e 70%);border:2px solid #f6df9e;
+ color:#79313a;font-size:24px;box-shadow:0 3px 9px #0003;transition:opacity .3s}
+.open .flap{transform:rotateX(180deg);z-index:1}
+.open .letter{transform:translateY(-125px);bottom:4%}
+.open .seal{opacity:0}
+.hint{font:12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#e6d3a2;margin-top:8px;transition:opacity .3s}
+.open .hint{opacity:0}
+.sparkle{position:absolute;z-index:8;pointer-events:none;color:#f8dc91;font-size:22px;animation:burst 1.4s ease-out forwards}
+@keyframes burst{0%{opacity:0;transform:translate(0,0) scale(.3)}20%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) scale(1.2) rotate(35deg)}}
+.footer{font:11px Arial,sans-serif;color:#aebbb0;margin-top:20px;letter-spacing:.08em}
+@media(max-height:700px){.envelope-wrap{height:285px}.envelope{height:220px}.open .letter{transform:translateY(-110px)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="scene">
+  <div class="eyebrow">Una pequeña sorpresa de Navidad</div>
+  <h1>Para Lorenzo</h1>
+  <p class="subtitle">Hay cosas bonitas que merecen abrirse despacio…</p>
+  <div class="envelope-wrap" id="scene">
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Abrir el sobre de Navidad">
+      <div class="back"></div>
+      <article class="letter">
+        <div class="mini">Para nosotros, siempre</div>
+        <h2>Feliz Navidad ❤️</h2>
+        <p>Nuestra segunda Navidad juntos, quizás un poco diferente, pero siempre juntos. Feliz Navidad y feliz 26 junto a mí.<br><br>
+        Estoy orgullosa del hombre que eres y, sobre todo, de cómo estamos llevando la relación. A veces es necesario pasar por tormentas hasta llegar a la calma, pero te prometo que las tormentas no son para siempre; lo que siento por ti, sí.<br><br>
+        Te quiero y te admiro.</p>
+        <div class="date">26 · 04 · 2025</div>
+      </article>
+      <div class="front"></div>
+      <div class="flap"></div>
+      <div class="seal">♥</div>
+    </div>
+  </div>
+  <div class="hint" id="hint">Pulsa el sobre para abrirlo</div>
+  <div class="footer">26 / 04 / 2025 &nbsp;·&nbsp; Nuestra historia</div>
+</main>
+<script>
+const envelope=document.getElementById('envelope');
+const scene=document.getElementById('scene');
+function openLetter(){
+  if(envelope.classList.contains('open')) return;
+  envelope.classList.add('open');
+  document.getElementById('hint').textContent='Con todo mi amor';
+  const symbols=['✦','✧','⋆','✨'];
+  for(let i=0;i<24;i++){
+    const s=document.createElement('span');s.className='sparkle';
+    s.textContent=symbols[i%symbols.length];
+    s.style.left=(42+Math.random()*16)+'%';s.style.top=(40+Math.random()*20)+'%';
+    s.style.setProperty('--x',(Math.random()*360-180)+'px');
+    s.style.setProperty('--y',(Math.random()*-230-30)+'px');
+    s.style.animationDelay=(Math.random()*.35)+'s';
+    scene.appendChild(s);setTimeout(()=>s.remove(),1900);
+  }
+}
+envelope.addEventListener('click',openLetter);
+envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}});
+</script>
+</body>
+</html>
